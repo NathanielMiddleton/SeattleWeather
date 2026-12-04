@@ -9,9 +9,9 @@
 | 💨 **Wind** | 2.8 mph NNE (gusts 4.7 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1018.0 hPa |
+| 🧭 **Pressure** | 1018.2 hPa |
 
-**Observed:** 2026-12-04 00:00 GMT-8 · **Dashboard updated:** 2026-12-04 08:02 UTC
+**Observed:** 2026-12-04 00:00 GMT-8 · **Dashboard updated:** 2026-12-04 08:12 UTC
 
 ## Recent readings
 
