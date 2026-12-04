@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 43.6°F (feels like 40.1°F) |
+| 🌡️ **Temperature** | 43.6°F (feels like 40.2°F) |
 | 💧 **Humidity** | 92% |
-| 💨 **Wind** | 3.2 mph N (gusts 7.2 mph) |
+| 💨 **Wind** | 3.2 mph N (gusts 6.3 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1013.9 hPa |
+| 🧭 **Pressure** | 1014.0 hPa |
 
-**Observed:** 2026-12-03 17:30 GMT-8 · **Dashboard updated:** 2026-12-04 01:39 UTC
+**Observed:** 2026-12-03 17:45 GMT-8 · **Dashboard updated:** 2026-12-04 01:49 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-03 17:45 | ☁️ Overcast | 43.6°F | 40.2°F | 92% | 3.2 mph N | 0.000 in |
 | 2026-12-03 17:30 | ☁️ Overcast | 43.6°F | 40.1°F | 92% | 3.2 mph N | 0.000 in |
 | 2026-12-03 17:15 | ☁️ Overcast | 43.7°F | 40.0°F | 92% | 3.7 mph NNE | 0.000 in |
 | 2026-12-03 17:00 | ☁️ Overcast | 43.8°F | 40.6°F | 92% | 2.6 mph NNE | 0.000 in |
