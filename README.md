@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 43.6°F (feels like 38.8°F) |
+| 🌡️ **Temperature** | 43.6°F (feels like 39.0°F) |
 | 💧 **Humidity** | 93% |
-| 💨 **Wind** | 6.4 mph SSW (gusts 12.3 mph) |
+| 💨 **Wind** | 6.0 mph SSW (gusts 12.1 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
-| ☁️ **Cloud cover** | 43% |
-| 🧭 **Pressure** | 1024.7 hPa |
+| ☁️ **Cloud cover** | 36% |
+| 🧭 **Pressure** | 1024.9 hPa |
 
-**Observed:** 2026-12-06 15:00 GMT-8 · **Dashboard updated:** 2026-12-06 23:08 UTC
+**Observed:** 2026-12-06 15:15 GMT-8 · **Dashboard updated:** 2026-12-06 23:18 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-06 15:15 | 🌤️ Mainly clear | 43.6°F | 39.0°F | 93% | 6.0 mph SSW | 0.000 in |
 | 2026-12-06 15:00 | 🌤️ Mainly clear | 43.6°F | 38.8°F | 93% | 6.4 mph SSW | 0.000 in |
 | 2026-12-06 14:45 | 🌤️ Mainly clear | 43.4°F | 38.6°F | 93% | 6.5 mph SSW | 0.000 in |
 | 2026-12-06 14:30 | ⛅ Partly cloudy | 43.6°F | 38.7°F | 93% | 6.7 mph S | 0.000 in |
@@ -40,6 +41,5 @@
 | 2026-12-06 10:00 | 🌫️ Fog | 41.3°F | 38.3°F | 100% | 2.1 mph S | 0.000 in |
 | 2026-12-06 09:45 | 🌫️ Fog | 40.9°F | 38.0°F | 100% | 1.6 mph SSE | 0.000 in |
 | 2026-12-06 09:30 | 🌫️ Fog | 40.5°F | 37.6°F | 100% | 1.6 mph SSE | 0.000 in |
-| 2026-12-06 09:15 | 🌫️ Fog | 40.4°F | 37.4°F | 100% | 1.8 mph S | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
