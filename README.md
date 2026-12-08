@@ -8,10 +8,10 @@
 | 💧 **Humidity** | 88% |
 | 💨 **Wind** | 16.7 mph SW (gusts 33.3 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
-| ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1017.8 hPa |
+| ☁️ **Cloud cover** | 89% |
+| 🧭 **Pressure** | 1018.5 hPa |
 
-**Observed:** 2026-12-08 11:45 GMT-8 · **Dashboard updated:** 2026-12-08 19:49 UTC
+**Observed:** 2026-12-08 11:45 GMT-8 · **Dashboard updated:** 2026-12-08 19:59 UTC
 
 ## Recent readings
 
