@@ -9,9 +9,9 @@
 | 💨 **Wind** | 16.8 mph SSW (gusts 36.9 mph) |
 | 🌧️ **Precipitation** | 0.004 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1023.6 hPa |
+| 🧭 **Pressure** | 1023.4 hPa |
 
-**Observed:** 2026-12-08 02:30 GMT-8 · **Dashboard updated:** 2026-12-08 10:32 UTC
+**Observed:** 2026-12-08 02:30 GMT-8 · **Dashboard updated:** 2026-12-08 10:42 UTC
 
 ## Recent readings
 
