@@ -11,7 +11,7 @@
 | ☁️ **Cloud cover** | 100% |
 | 🧭 **Pressure** | 1004.8 hPa |
 
-**Observed:** 2026-12-10 10:30 GMT-8 · **Dashboard updated:** 2026-12-10 18:33 UTC
+**Observed:** 2026-12-10 10:30 GMT-8 · **Dashboard updated:** 2026-12-10 18:43 UTC
 
 ## Recent readings
 
