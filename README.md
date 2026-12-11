@@ -4,14 +4,14 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 42.9°F (feels like 32.7°F) |
-| 💧 **Humidity** | 87% |
+| 🌡️ **Temperature** | 42.9°F (feels like 32.5°F) |
+| 💧 **Humidity** | 83% |
 | 💨 **Wind** | 18.1 mph SW (gusts 28.4 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1009.8 hPa |
+| 🧭 **Pressure** | 1009.6 hPa |
 
-**Observed:** 2026-12-10 20:00 GMT-8 · **Dashboard updated:** 2026-12-11 04:02 UTC
+**Observed:** 2026-12-10 20:00 GMT-8 · **Dashboard updated:** 2026-12-11 04:12 UTC
 
 ## Recent readings
 
