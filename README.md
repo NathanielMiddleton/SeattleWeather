@@ -1,17 +1,17 @@
 # ⛅ Weather Dashboard — Seattle, WA
 
-## 39.4°F · Partly cloudy
+## 39.8°F · Partly cloudy
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 39.4°F (feels like 34.6°F) |
+| 🌡️ **Temperature** | 39.8°F (feels like 35.1°F) |
 | 💧 **Humidity** | 83% |
-| 💨 **Wind** | 3.2 mph S (gusts 6.7 mph) |
+| 💨 **Wind** | 3.2 mph E (gusts 6.5 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 62% |
 | 🧭 **Pressure** | 1022.1 hPa |
 
-**Observed:** 2026-12-11 19:30 GMT-8 · **Dashboard updated:** 2026-12-12 03:30 UTC
+**Observed:** 2026-12-11 19:30 GMT-8 · **Dashboard updated:** 2026-12-12 03:40 UTC
 
 ## Recent readings
 
