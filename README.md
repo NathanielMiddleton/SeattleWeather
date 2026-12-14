@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 49.0°F (feels like 40.9°F) |
-| 💧 **Humidity** | 92% |
-| 💨 **Wind** | 17.2 mph SSW (gusts 33.8 mph) |
+| 🌡️ **Temperature** | 49.0°F (feels like 41.7°F) |
+| 💧 **Humidity** | 91% |
+| 💨 **Wind** | 15.1 mph S (gusts 30.2 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
 | 🧭 **Pressure** | 1022.2 hPa |
 
-**Observed:** 2026-12-14 09:00 GMT-8 · **Dashboard updated:** 2026-12-14 17:09 UTC
+**Observed:** 2026-12-14 09:15 GMT-8 · **Dashboard updated:** 2026-12-14 17:19 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-14 09:15 | ☁️ Overcast | 49.0°F | 41.7°F | 91% | 15.1 mph S | 0.000 in |
 | 2026-12-14 09:00 | ☁️ Overcast | 49.0°F | 40.9°F | 92% | 17.2 mph SSW | 0.000 in |
 | 2026-12-14 08:45 | ☁️ Overcast | 48.8°F | 41.4°F | 93% | 15.5 mph S | 0.000 in |
 | 2026-12-14 08:30 | ☁️ Overcast | 49.0°F | 41.4°F | 93% | 16.2 mph SSW | 0.000 in |
@@ -40,6 +41,5 @@
 | 2026-12-14 04:00 | ☁️ Overcast | 48.4°F | 40.9°F | 92% | 15.4 mph SSW | 0.000 in |
 | 2026-12-14 03:45 | ☁️ Overcast | 48.3°F | 40.9°F | 91% | 14.8 mph SSW | 0.000 in |
 | 2026-12-14 03:30 | 🌦️ Drizzle | 48.3°F | 41.1°F | 92% | 14.6 mph SSW | 0.004 in |
-| 2026-12-14 03:15 | ☁️ Overcast | 48.4°F | 41.0°F | 91% | 15.0 mph SSW | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
