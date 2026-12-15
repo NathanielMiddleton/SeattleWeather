@@ -1076,3 +1076,4 @@ time,temp,feels_like,humidity,wind,wind_dir,precip,conditions
 2026-12-14 20:15,48.9,42.1,89,13.4,S,0.000,☁️ Overcast
 2026-12-14 20:30,49.2,41.1,88,16.4,S,0.008,🌦️ Drizzle
 2026-12-14 20:45,49.1,40.4,83,17.0,S,0.004,🌦️ Drizzle
+2026-12-14 21:00,48.9,40.9,84,15.4,S,0.020,🌧️ Light rain
