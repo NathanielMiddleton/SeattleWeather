@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 47.1°F (feels like 39.1°F) |
+| 🌡️ **Temperature** | 47.1°F (feels like 38.9°F) |
 | 💧 **Humidity** | 81% |
-| 💨 **Wind** | 14.0 mph SW (gusts 22.4 mph) |
+| 💨 **Wind** | 14.6 mph SW (gusts 24.4 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1017.8 hPa |
+| 🧭 **Pressure** | 1017.9 hPa |
 
-**Observed:** 2026-12-18 11:00 GMT-8 · **Dashboard updated:** 2026-12-18 19:09 UTC
+**Observed:** 2026-12-18 11:15 GMT-8 · **Dashboard updated:** 2026-12-18 19:19 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-18 11:15 | ☁️ Overcast | 47.1°F | 38.9°F | 81% | 14.6 mph SW | 0.000 in |
 | 2026-12-18 11:00 | ☁️ Overcast | 47.1°F | 39.1°F | 81% | 14.0 mph SW | 0.000 in |
 | 2026-12-18 10:45 | ☁️ Overcast | 47.1°F | 38.6°F | 81% | 15.3 mph SW | 0.000 in |
 | 2026-12-18 10:30 | ☁️ Overcast | 47.1°F | 37.9°F | 81% | 16.9 mph SW | 0.000 in |
@@ -40,6 +41,5 @@
 | 2026-12-18 06:00 | ☁️ Overcast | 47.6°F | 40.0°F | 81% | 13.1 mph SW | 0.000 in |
 | 2026-12-18 05:45 | ☁️ Overcast | 47.6°F | 40.2°F | 86% | 13.5 mph SW | 0.000 in |
 | 2026-12-18 05:30 | ☁️ Overcast | 47.6°F | 40.0°F | 86% | 14.1 mph SW | 0.000 in |
-| 2026-12-18 05:15 | ☁️ Overcast | 48.5°F | 40.9°F | 86% | 14.5 mph SSW | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
