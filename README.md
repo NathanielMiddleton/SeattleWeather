@@ -1,22 +1,23 @@
 # ❄️ Weather Dashboard — Seattle, WA
 
-## 32.8°F · Heavy snow
+## 32.9°F · Heavy snow
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 32.8°F (feels like 23.9°F) |
+| 🌡️ **Temperature** | 32.9°F (feels like 23.8°F) |
 | 💧 **Humidity** | 97% |
-| 💨 **Wind** | 11.9 mph N (gusts 28.0 mph) |
-| 🌧️ **Precipitation** | 0.035 in |
+| 💨 **Wind** | 12.5 mph N (gusts 28.2 mph) |
+| 🌧️ **Precipitation** | 0.024 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 988.7 hPa |
+| 🧭 **Pressure** | 988.3 hPa |
 
-**Observed:** 2026-12-20 16:45 GMT-8 · **Dashboard updated:** 2026-12-21 00:56 UTC
+**Observed:** 2026-12-20 17:00 GMT-8 · **Dashboard updated:** 2026-12-21 01:06 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-20 17:00 | ❄️ Heavy snow | 32.9°F | 23.8°F | 97% | 12.5 mph N | 0.024 in |
 | 2026-12-20 16:45 | ❄️ Heavy snow | 32.8°F | 23.9°F | 97% | 11.9 mph N | 0.035 in |
 | 2026-12-20 16:30 | ❄️ Heavy snow | 32.7°F | 24.2°F | 97% | 11.0 mph N | 0.039 in |
 | 2026-12-20 16:15 | ❄️ Heavy snow | 33.1°F | 24.5°F | 97% | 11.2 mph N | 0.028 in |
@@ -40,6 +41,5 @@
 | 2026-12-20 11:45 | 🌨️ Snow | 35.9°F | 27.8°F | 97% | 11.4 mph NNE | 0.020 in |
 | 2026-12-20 11:30 | 🌧️ Light rain | 37.7°F | 30.5°F | 95% | 9.5 mph NNE | 0.020 in |
 | 2026-12-20 11:15 | 🌦️ Drizzle | 39.2°F | 33.0°F | 93% | 7.8 mph NE | 0.008 in |
-| 2026-12-20 11:00 | 🌧️ Light rain | 38.2°F | 30.4°F | 91% | 10.9 mph NNE | 0.024 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
