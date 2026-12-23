@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 36.7°F (feels like 31.0°F) |
-| 💧 **Humidity** | 76% |
-| 💨 **Wind** | 3.6 mph ESE (gusts 9.2 mph) |
+| 🌡️ **Temperature** | 36.7°F (feels like 30.9°F) |
+| 💧 **Humidity** | 75% |
+| 💨 **Wind** | 3.6 mph SE (gusts 10.5 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
-| ☁️ **Cloud cover** | 97% |
+| ☁️ **Cloud cover** | 96% |
 | 🧭 **Pressure** | 1022.7 hPa |
 
-**Observed:** 2026-12-23 07:45 GMT-8 · **Dashboard updated:** 2026-12-23 15:52 UTC
+**Observed:** 2026-12-23 08:00 GMT-8 · **Dashboard updated:** 2026-12-23 16:02 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-23 08:00 | ☁️ Overcast | 36.7°F | 30.9°F | 75% | 3.6 mph SE | 0.000 in |
 | 2026-12-23 07:45 | ☁️ Overcast | 36.7°F | 31.0°F | 76% | 3.6 mph ESE | 0.000 in |
 | 2026-12-23 07:30 | ☁️ Overcast | 36.5°F | 31.1°F | 78% | 3.1 mph ESE | 0.000 in |
 | 2026-12-23 07:15 | ☁️ Overcast | 35.4°F | 28.6°F | 77% | 6.0 mph SE | 0.000 in |
@@ -40,6 +41,5 @@
 | 2026-12-23 02:45 | ☁️ Overcast | 34.2°F | 28.7°F | 84% | 3.3 mph ESE | 0.000 in |
 | 2026-12-23 02:30 | ⛅ Partly cloudy | 34.1°F | 28.6°F | 83% | 2.9 mph ESE | 0.000 in |
 | 2026-12-23 02:15 | ☁️ Overcast | 34.9°F | 29.0°F | 86% | 4.6 mph SE | 0.000 in |
-| 2026-12-23 02:00 | ☁️ Overcast | 34.8°F | 28.8°F | 87% | 4.9 mph ESE | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
