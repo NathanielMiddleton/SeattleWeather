@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 44.0°F (feels like 40.7°F) |
-| 💧 **Humidity** | 94% |
-| 💨 **Wind** | 3.5 mph SW (gusts 5.4 mph) |
-| 🌧️ **Precipitation** | 0.008 in |
+| 🌡️ **Temperature** | 44.0°F (feels like 39.4°F) |
+| 💧 **Humidity** | 93% |
+| 💨 **Wind** | 6.1 mph SW (gusts 8.5 mph) |
+| 🌧️ **Precipitation** | 0.012 in |
 | ☁️ **Cloud cover** | 100% |
 | 🧭 **Pressure** | 1005.8 hPa |
 
-**Observed:** 2026-12-24 14:00 GMT-8 · **Dashboard updated:** 2026-12-24 22:10 UTC
+**Observed:** 2026-12-24 14:15 GMT-8 · **Dashboard updated:** 2026-12-24 22:21 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-24 14:15 | 🌦️ Drizzle | 44.0°F | 39.4°F | 93% | 6.1 mph SW | 0.012 in |
 | 2026-12-24 14:00 | 🌦️ Drizzle | 44.0°F | 40.7°F | 94% | 3.5 mph SW | 0.008 in |
 | 2026-12-24 13:45 | 🌦️ Drizzle | 44.0°F | 41.1°F | 94% | 2.6 mph SW | 0.008 in |
 | 2026-12-24 13:30 | 🌦️ Drizzle | 44.0°F | 42.1°F | 95% | 0.2 mph NNW | 0.008 in |
@@ -40,6 +41,5 @@
 | 2026-12-24 09:00 | 🌦️ Drizzle | 43.7°F | 38.9°F | 93% | 6.6 mph SSW | 0.004 in |
 | 2026-12-24 08:45 | 🌦️ Drizzle | 43.5°F | 39.5°F | 93% | 4.5 mph S | 0.008 in |
 | 2026-12-24 08:30 | ☁️ Overcast | 43.4°F | 39.3°F | 92% | 4.7 mph S | 0.000 in |
-| 2026-12-24 08:15 | 🌦️ Drizzle | 44.8°F | 37.0°F | 87% | 13.2 mph SSW | 0.012 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
