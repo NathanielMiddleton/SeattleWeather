@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 39.4°F (feels like 33.1°F) |
+| 🌡️ **Temperature** | 39.4°F (feels like 33.0°F) |
 | 💧 **Humidity** | 77% |
-| 💨 **Wind** | 6.0 mph ENE (gusts 8.1 mph) |
+| 💨 **Wind** | 6.3 mph ENE (gusts 8.5 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1011.4 hPa |
+| 🧭 **Pressure** | 1010.8 hPa |
 
-**Observed:** 2026-12-25 22:30 GMT-8 · **Dashboard updated:** 2026-12-26 06:40 UTC
+**Observed:** 2026-12-25 22:45 GMT-8 · **Dashboard updated:** 2026-12-26 06:50 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-25 22:45 | ☁️ Overcast | 39.4°F | 33.0°F | 77% | 6.3 mph ENE | 0.000 in |
 | 2026-12-25 22:30 | ☁️ Overcast | 39.4°F | 33.1°F | 76% | 6.0 mph ENE | 0.000 in |
 | 2026-12-25 22:15 | ☁️ Overcast | 38.8°F | 32.4°F | 77% | 6.3 mph E | 0.000 in |
 | 2026-12-25 22:00 | ☁️ Overcast | 38.8°F | 32.7°F | 78% | 5.7 mph E | 0.000 in |
@@ -40,6 +41,5 @@
 | 2026-12-25 17:30 | 🌤️ Mainly clear | 43.6°F | 38.5°F | 84% | 5.9 mph SSW | 0.000 in |
 | 2026-12-25 17:15 | 🌤️ Mainly clear | 43.6°F | 38.6°F | 85% | 5.9 mph SSW | 0.000 in |
 | 2026-12-25 17:00 | 🌤️ Mainly clear | 43.1°F | 37.8°F | 85% | 6.5 mph SSW | 0.000 in |
-| 2026-12-25 16:45 | 🌤️ Mainly clear | 43.6°F | 38.3°F | 85% | 6.6 mph S | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
