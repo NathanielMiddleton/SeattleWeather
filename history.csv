@@ -2264,3 +2264,4 @@ time,temp,feels_like,humidity,wind,wind_dir,precip,conditions
 2026-12-27 05:15,41.0,35.6,89,6.1,SSE,0.000,☁️ Overcast
 2026-12-27 05:30,40.9,35.1,89,6.9,SSE,0.000,☁️ Overcast
 2026-12-27 05:45,41.7,35.9,88,7.4,SSE,0.004,🌦️ Drizzle
+2026-12-27 06:00,41.8,36.9,88,5.1,SSW,0.016,🌧️ Light rain
