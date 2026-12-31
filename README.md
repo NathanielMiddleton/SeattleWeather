@@ -1,22 +1,23 @@
 # ☁️ Weather Dashboard — Seattle, WA
 
-## 43.0°F · Overcast
+## 42.6°F · Overcast
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 43.0°F (feels like 36.3°F) |
-| 💧 **Humidity** | 76% |
-| 💨 **Wind** | 8.4 mph S (gusts 21.0 mph) |
+| 🌡️ **Temperature** | 42.6°F (feels like 35.7°F) |
+| 💧 **Humidity** | 75% |
+| 💨 **Wind** | 8.5 mph S (gusts 23.0 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
 | 🧭 **Pressure** | 993.8 hPa |
 
-**Observed:** 2026-12-30 18:30 GMT-8 · **Dashboard updated:** 2026-12-31 02:43 UTC
+**Observed:** 2026-12-30 18:45 GMT-8 · **Dashboard updated:** 2026-12-31 02:53 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2026-12-30 18:45 | ☁️ Overcast | 42.6°F | 35.7°F | 75% | 8.5 mph S | 0.000 in |
 | 2026-12-30 18:30 | ☁️ Overcast | 42.4°F | 34.4°F | 76% | 11.3 mph SSW | 0.000 in |
 | 2026-12-30 18:15 | ☁️ Overcast | 42.5°F | 35.0°F | 77% | 10.2 mph S | 0.000 in |
 | 2026-12-30 18:00 | ☁️ Overcast | 42.2°F | 34.6°F | 78% | 10.6 mph S | 0.000 in |
@@ -40,6 +41,5 @@
 | 2026-12-30 13:30 | ☁️ Overcast | 47.2°F | 42.6°F | 72% | 4.5 mph S | 0.000 in |
 | 2026-12-30 13:15 | 🌦️ Drizzle | 46.7°F | 41.2°F | 72% | 6.5 mph S | 0.004 in |
 | 2026-12-30 13:00 | ☁️ Overcast | 47.5°F | 42.5°F | 72% | 5.6 mph SSE | 0.000 in |
-| 2026-12-30 12:45 | ☁️ Overcast | 48.4°F | 44.6°F | 71% | 2.9 mph E | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
