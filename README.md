@@ -8,10 +8,10 @@
 | 💧 **Humidity** | 82% |
 | 💨 **Wind** | 3.6 mph ENE (gusts 5.8 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
-| ☁️ **Cloud cover** | 92% |
+| ☁️ **Cloud cover** | 100% |
 | 🧭 **Pressure** | 1010.5 hPa |
 
-**Observed:** 2027-01-01 09:30 GMT-8 · **Dashboard updated:** 2027-01-01 17:33 UTC
+**Observed:** 2027-01-01 09:30 GMT-8 · **Dashboard updated:** 2027-01-01 17:43 UTC
 
 ## Recent readings
 
