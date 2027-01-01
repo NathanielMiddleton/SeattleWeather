@@ -4,14 +4,14 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 36.7°F (feels like 32.0°F) |
-| 💧 **Humidity** | 77% |
+| 🌡️ **Temperature** | 36.7°F (feels like 32.1°F) |
+| 💧 **Humidity** | 79% |
 | 💨 **Wind** | 1.3 mph ENE (gusts 8.7 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 99% |
-| 🧭 **Pressure** | 1009.5 hPa |
+| 🧭 **Pressure** | 1009.7 hPa |
 
-**Observed:** 2027-01-01 01:45 GMT-8 · **Dashboard updated:** 2027-01-01 09:49 UTC
+**Observed:** 2027-01-01 01:45 GMT-8 · **Dashboard updated:** 2027-01-01 09:59 UTC
 
 ## Recent readings
 
