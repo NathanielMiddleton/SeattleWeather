@@ -4,19 +4,20 @@
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 37.0°F (feels like 32.3°F) |
-| 💧 **Humidity** | 73% |
-| 💨 **Wind** | 1.1 mph ENE (gusts 7.8 mph) |
+| 🌡️ **Temperature** | 37.0°F (feels like 32.1°F) |
+| 💧 **Humidity** | 72% |
+| 💨 **Wind** | 1.4 mph SE (gusts 9.8 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
-| ☁️ **Cloud cover** | 28% |
-| 🧭 **Pressure** | 1010.2 hPa |
+| ☁️ **Cloud cover** | 37% |
+| 🧭 **Pressure** | 1010.3 hPa |
 
-**Observed:** 2027-01-01 04:45 GMT-8 · **Dashboard updated:** 2027-01-01 12:51 UTC
+**Observed:** 2027-01-01 05:00 GMT-8 · **Dashboard updated:** 2027-01-01 13:01 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2027-01-01 05:00 | 🌤️ Mainly clear | 37.0°F | 32.1°F | 72% | 1.4 mph SE | 0.000 in |
 | 2027-01-01 04:45 | 🌤️ Mainly clear | 37.0°F | 32.3°F | 73% | 1.1 mph ENE | 0.000 in |
 | 2027-01-01 04:30 | 🌤️ Mainly clear | 37.2°F | 32.2°F | 74% | 2.0 mph SE | 0.000 in |
 | 2027-01-01 04:15 | 🌤️ Mainly clear | 36.5°F | 31.2°F | 75% | 2.5 mph SSE | 0.000 in |
@@ -40,6 +41,5 @@
 | 2026-12-31 23:45 | ☁️ Overcast | 37.9°F | 32.1°F | 75% | 4.2 mph E | 0.000 in |
 | 2026-12-31 23:30 | ☁️ Overcast | 37.8°F | 31.8°F | 74% | 4.5 mph E | 0.000 in |
 | 2026-12-31 23:15 | ☁️ Overcast | 37.8°F | 32.3°F | 75% | 3.6 mph SSE | 0.000 in |
-| 2026-12-31 23:00 | ☁️ Overcast | 38.0°F | 32.3°F | 76% | 4.1 mph SSE | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
