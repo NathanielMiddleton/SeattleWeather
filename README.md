@@ -1,22 +1,23 @@
 # ☁️ Weather Dashboard — Seattle, WA
 
-## 46.9°F · Overcast
+## 46.6°F · Overcast
 
 | | |
 |---|---|
-| 🌡️ **Temperature** | 46.9°F (feels like 42.8°F) |
-| 💧 **Humidity** | 76% |
-| 💨 **Wind** | 3.9 mph NNW (gusts 4.7 mph) |
+| 🌡️ **Temperature** | 46.6°F (feels like 42.7°F) |
+| 💧 **Humidity** | 78% |
+| 💨 **Wind** | 3.6 mph NNW (gusts 6.0 mph) |
 | 🌧️ **Precipitation** | 0.000 in |
 | ☁️ **Cloud cover** | 100% |
-| 🧭 **Pressure** | 1008.6 hPa |
+| 🧭 **Pressure** | 1008.5 hPa |
 
-**Observed:** 2027-01-01 14:15 GMT-8 · **Dashboard updated:** 2027-01-01 22:26 UTC
+**Observed:** 2027-01-01 14:30 GMT-8 · **Dashboard updated:** 2027-01-01 22:36 UTC
 
 ## Recent readings
 
 | Time (GMT-8) | Conditions | Temp | Feels like | Humidity | Wind | Precip |
 |---|---|---|---|---|---|---|
+| 2027-01-01 14:30 | ☁️ Overcast | 46.6°F | 42.7°F | 78% | 3.6 mph NNW | 0.000 in |
 | 2027-01-01 14:15 | ☁️ Overcast | 46.9°F | 42.8°F | 76% | 3.9 mph NNW | 0.000 in |
 | 2027-01-01 14:00 | ☁️ Overcast | 47.0°F | 43.3°F | 75% | 2.8 mph NW | 0.000 in |
 | 2027-01-01 13:45 | ☁️ Overcast | 47.2°F | 43.4°F | 73% | 2.9 mph NW | 0.000 in |
@@ -40,6 +41,5 @@
 | 2027-01-01 09:15 | ☁️ Overcast | 39.1°F | 34.7°F | 78% | 1.7 mph SE | 0.000 in |
 | 2027-01-01 09:00 | ☁️ Overcast | 38.8°F | 34.7°F | 76% | 0.7 mph WSW | 0.000 in |
 | 2027-01-01 08:45 | ☁️ Overcast | 38.4°F | 33.9°F | 75% | 1.3 mph WNW | 0.000 in |
-| 2027-01-01 08:30 | ☁️ Overcast | 37.2°F | 32.0°F | 72% | 2.2 mph SSW | 0.000 in |
 
 <sub>Location: 47.61, -122.33 · Data: [Open-Meteo](https://open-meteo.com/) · Full log: [history.csv](history.csv)</sub>
